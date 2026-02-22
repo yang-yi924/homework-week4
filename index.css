@@ -100,3 +100,47 @@ icon-jinbi {
   color: rgb(250, 184, 41);
   text-shadow: 0 0 10px rgb(248, 245, 245);
 }
+@media (max-width: 768px) {
+  .time {
+    height: 18vh;
+    font-size: 8vw;
+  }
+  .time p img {
+    width: 10vw;
+    height: 10vh;
+  }
+  .font1,
+  .font2  {
+  top: 25vh;
+  width: 8vw;
+  height: 50vh;
+  font-size: 12vw;
+  line-height: 12vh;
+  text-align: center;
+  }
+  .font1 {
+    left: 8vw;
+  }
+  .font2 {
+    right: 8vw;
+  }
+  .money {
+    font-size: 9vw;
+    padding-bottom: -32vh;
+  }
+  .money p .add {
+    display: block;
+    font-size: 12vw;
+    text-indent: -0.8em;
+  }
+  .money img {
+    width: 60vw;
+    height: 45vh;
+    margin-top: 60px;
+  }
+  .iconfont {
+    display: block;
+    line-height: 6vh;
+    font-size: 13vw !important;
+  }
+}
