@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.box {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgb(170, 3, 3);
+  overflow: hidden;
+}
+.time {
+  color: rgb(249, 253, 219);
+  width: 100vw;
+  height: 18vh;
+  margin: auto;
+  font-size: 4vw;
+  white-space: nowrap;
+  padding-top: 2vh;
+  text-align: center;
+}
+.time p img {
+  width: 6vw;
+  height: 10vh;
+  cursor: pointer;
+}
+.time .second {
+  color: rgb(247, 177, 15);
+}
+.money {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2vh;
+  width: 50vw;
+  height: 82vh;
+  margin: auto;
+  font-size: 4vw;
+  text-align: center;
+  white-space: nowrap;
+}
+.money img {
+  width: 45vw;
+  height: 65vh;
+  cursor: pointer;
+  margin-top: 30px;
+  outline: none;
+}
+.money>span {
+  color: rgb(236, 236, 153);
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%,-50%);
+  animation: floatUp 1s forwards;
+  text-shadow: 0 0 5px gold;
+}
+.money p .fixed {
+  color: rgb(249, 253, 219);
+}
+.money p .add {
+  color: rgb(247, 177, 15);
+}
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%,-50%) translateY(-8vh);
+    opacity: 0;
+  }
+}
+.font1,
+.font2  {
+  text-shadow: 0 0 8px rgb(123, 123, 120);
+  color: rgb(247, 177, 15);
+  position: absolute;
+  top: 13vh;
+  width: 8vw;
+  height: 50vh;
+  font-size: 6vw;
+  text-align: center;
+}
+.font1 {
+  left: 10vw;
+}
+.font2 {
+  right: 10vw;
+}
+.iconfont {
+  display: block;
+  font-size: 6vw !important;
+}
+.icon-yuanbao1 {
+  color: rgb(218, 42, 42);
+  text-shadow: 0 0 10px gold;
+}
+icon-jinbi {
+  color: rgb(250, 184, 41);
+  text-shadow: 0 0 10px rgb(248, 245, 245);
+}
